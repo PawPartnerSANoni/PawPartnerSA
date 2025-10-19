@@ -1,0 +1,7 @@
+cd path/to/pawpartnersa-final
+git init
+git add .
+git commit -m "Initial commit - Paw Partner SA site"
+git branch -M main
+git remote add origin https://github.com/PawPartnerSANoni/pawpartnersa.git
+git push -u origin main
